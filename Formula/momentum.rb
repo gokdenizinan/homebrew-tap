@@ -2,10 +2,10 @@
 
 # Terminal client for the Momentum Grids habit tracker.
 class Momentum < Formula
-  desc "Focus timers and today's habits for Momentum Grids, in your terminal"
+  desc "Focus timer, habits and tasks for Momentum Grids, in your terminal"
   homepage "https://github.com/gokdenizinan/momentum-cli"
-  url "https://github.com/gokdenizinan/momentum-cli/archive/refs/tags/v1.2.1.tar.gz"
-  sha256 "1011f6d4dcaef037f255f1048dd5be702614f6c70fa12f188864083d11d88329"
+  url "https://github.com/gokdenizinan/momentum-cli/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "6be0d130483895db2df0a51b2d0d69980cd40a88e3b753650c899493298e3b89"
   license "MIT"
 
   # Standard library only; macOS's built-in Python 3.9+ is enough.
