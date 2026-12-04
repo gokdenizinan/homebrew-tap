@@ -4,8 +4,8 @@
 class Momentum < Formula
   desc "Focus timer, habits and tasks for Momentum Grids, in your terminal"
   homepage "https://github.com/gokdenizinan/momentum-cli"
-  url "https://github.com/gokdenizinan/momentum-cli/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "6be0d130483895db2df0a51b2d0d69980cd40a88e3b753650c899493298e3b89"
+  url "https://github.com/gokdenizinan/momentum-cli/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "2c36ba22f2f9dfb19431ff1649bd2c45b663ebad7815a2ae07fc61cd01905f69"
   license "MIT"
 
   # Standard library only; macOS's built-in Python 3.9+ is enough.
